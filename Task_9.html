@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+/*
+    TASK 9: Simple Calculator
+        -> Ask user to enter two numbers and one operator using prompt().
+        -> Use switch to perform the operation based on operator:
+            "+" means addition
+            "-" means subtraction
+            "*" means multiplication
+            "/" means division
+        -> For any other operator, display Invalid Operator.
+*/        
+        var num1 = Number(prompt("Enter Number 1 : "));
+        var num2 = Number(prompt("Enter Number 2 : "));
+        var operator = prompt("Enter Operator [+ , - , * , /]: ");
+
+        if(isNaN(num1) && isNaN(num2)) alert("Invalid Numbers!!");
+        else{
+            switch(operator)
+            {
+                case "+" : alert(` Addition : ${num1+num2}`); break;
+                case "-" : alert(` Substraction : ${num1-num2}`); break;
+                case "*" : alert(` Multiplication : ${num1*num2}`); break;
+                case "/" : alert(` Divison : ${num1/num2}`); break;
+
+                default : alert("Invalid Operator!!");
+            }
+        }
+    </script>
+</body>
+</html>

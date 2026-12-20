@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day Name</title>
+</head>
+<body>
+    <script>
+/*
+    TASK 8: Day Name
+        -> Ask user to enter day number using prompt().
+        -> Use a switch statement to display the day name.
+        -> Assume:
+            1 = Monday, 2 = Tuesday, 3 = Wednesday, 4 = Thursday,
+            5 = Friday, 6 = Saturday, 7 = Sunday.
+            For any other value, display Invalid Day.
+*/
+        var dayNumber = Number( prompt("Enter Day Number : ") );
+        switch(dayNumber)
+        {
+            case 1 : alert("Monday"); break;
+            case 2 : alert("Tuesday"); break;
+            case 3 : alert("Wednesday"); break;
+            case 4 : alert("Thursday"); break;
+            case 5 : alert("Friday"); break;
+            case 6 : alert("Saturday"); break;
+            case 7 : alert("Sunday"); break;
+            default : alert("Day Number Should be between [1 - 7]");
+        }
+
+    </script>
+</body>
+</html>

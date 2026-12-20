@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Message</title>
+</head>
+<body>
+    <script>
+/*
+    TASK 2: Welcome Message
+        -> Ask user to enter a Boolean value using prompt().
+        -> Store true in a variable named isLoggedIn.
+        -> If the user is logged in, display "Welcome User".
+*/
+        var input = prompt("Did you Logged In: ");
+        var isLoggedIn = input !== null && input.trim().toLowerCase() === "true";
+        alert(`${isLoggedIn ? "Welcome user!!" : "Need to Login"}`);
+
+    </script>
+</body>
+</html>

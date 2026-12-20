@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+</head>
+<body>
+    <script>    
+/*
+    TASK 6: Grade Calculator
+        -> Ask user to enter marks using prompt().
+        -> Use these rules:
+            - 90 or above: Grade A
+            - 75 to 89: Grade B
+            - 50 to 74: Grade C
+            - Below 50: Fail
+
+        -> Display the correct grade.
+*/
+        var marks = Number(prompt("Enter Your Marks : "));
+        alert(`${marks>=90 ? "Grade A" : marks>=75 ? "Grade B" : marks>=50 ? "Grade C" : "Fail"}`);
+    
+    </script>
+</body>
+</html>
