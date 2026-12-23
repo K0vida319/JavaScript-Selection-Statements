@@ -1,0 +1,19 @@
+#check-in
+{
+    width: 35%;
+}
+a
+{
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    padding: 2px 0px;
+}
+a:hover
+{
+    border-bottom: 1px white solid;
+}
+/* input:hover
+{
+    cursor: pointer;
+} */
