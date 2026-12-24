@@ -10,12 +10,16 @@ function checkInNow()
     {
         alert("Invalid Name!!");
         document.getElementById("resultStatus").innerHTML += `
-        <h3></h3>`;
+        <br>
+        Please enter passenger name.`;
         return;
     }
-    else
+    if(passengerAge<18)
     {
-
+        alert("Passenger must be 18 or above for this demo.")
+        document.getElementById("resultStatus").innerHTML += `
+        Passenger must be 18 or above for this demo.
+        `;
     }
     alert(passengerAge+" "+passengerName+" "+travelClass);
 }
