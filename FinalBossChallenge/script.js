@@ -66,16 +66,21 @@ function checkInNow()
         switch(travelClass)
         {
             case "economy" :   
-                resultStatus.innerHTML += `
-                    
-                `;
-            break;
-        
             case "business" :
-            break;
-        
             case "firstclass" :
+                resultStatus.innerHTML += `
+                    <span class="bi-check-circle-fill">CHECK-N SUCCESSFUL</span>
+                    <br>
+                    Passenger: ${passengerName} <br>
+                    Age: ${passengerAge} <br>
+                    Destination: ${destination}<br>
+                    Travel Class: ${travelClass}<br>
+                    Baggage: ${baggageWeight} kg <br>
+                    <h3> Have a Safe Journey </h3>
+                `;
+        
             break;
+            
         }
     }
 }
