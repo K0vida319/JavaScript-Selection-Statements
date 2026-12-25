@@ -58,30 +58,31 @@ function checkInNow()
         }
     }
 
-    if(travelClass!="") 
+    if(travelClass==="") 
     {
             resultStatus.innerHTML += `
             ${!flag?`<h3>Check-in Failed</h3>`:``}
+            Please select a travel class.
         `;
-        switch(travelClass)
-        {
-            case "economy" :   
-            case "business" :
-            case "firstclass" :
-                resultStatus.innerHTML += `
-                    <span class="bi-check-circle-fill">CHECK-N SUCCESSFUL</span>
-                    <br>
-                    Passenger: ${passengerName} <br>
-                    Age: ${passengerAge} <br>
-                    Destination: ${destination}<br>
-                    Travel Class: ${travelClass}<br>
-                    Baggage: ${baggageWeight} kg <br>
-                    <h3> Have a Safe Journey </h3>
-                `;
+        return;
+    }
+    switch(travelClass)
+    {
+        case "economy" :   
+        case "business" :
+        case "firstclass" :
+            resultStatus.innerHTML += `
+                <h3>✓ CHECK-IN SUCCESSFUL</h3>
+                Passenger: ${passengerName} <br>
+                Age: ${passengerAge} <br>
+                Destination: ${destination}<br>
+                Travel Class: ${travelClass}<br>
+                Baggage: ${baggageWeight} kg <br>
+                <h5> Have a Safe Journey </h5>
+            `;
         
-            break;
+        break;
             
-        }
     }
 }
 
